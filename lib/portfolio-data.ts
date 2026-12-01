@@ -12,15 +12,15 @@ const GITHUB_USER = 'https://github.com/Leonell92'
 
 export const siteConfig = {
   name: 'Leo Emmanuel',
-  title: 'Python Developer • AI Engineer • Automation Specialist • Data Analyst',
+  title: 'AI & Workflow Automation Consultant',
   email: 'Lemmanuel659@gmail.com',
   github: GITHUB_USER,
-  linkedin: 'https://www.linkedin.com/in/leo-emmanuel-550488150/',
+  linkedin: 'https://www.linkedin.com/in/eze-emmanuel-550488150/',
   resumeUrl: '/resume.pdf',
 }
 
 export const navLinks = [
-  { href: '#expertise', label: 'Expertise' },
+  { href: '#expertise', label: 'Services' },
   { href: '#projects', label: 'Projects' },
   { href: '#analytics', label: 'Analytics' },
   { href: '#journey', label: 'Journey' },
@@ -38,98 +38,98 @@ export interface ExpertiseItem {
 export const expertiseItems: ExpertiseItem[] = [
   {
     icon: Brain,
-    title: 'AI Engineering',
+    title: 'AI Assistants & Support',
     description:
-      'I build AI-powered applications using tools like ChatGPT, Grok, Gemini, Claude, LangChain, and vector databases. These systems can answer questions, search company knowledge, automate tasks, and improve productivity.',
+      'I set up practical AI assistants that help your team answer customer questions faster, search company documents in seconds, and handle routine daily work.',
     metrics: [
       { label: 'AI Systems Built', value: '12+' },
-      { label: 'LLM Integrations', value: '8+' },
+      { label: 'Tools Connected', value: '8+' },
     ],
     features: [
       'AI Assistants',
-      'Knowledge Search',
-      'Task Automation',
-      'Productivity Tools',
+      'Document Search',
+      'Customer Support Help',
+      'Team Productivity',
     ],
   },
   {
     icon: Layers,
-    title: 'Full Stack Systems',
+    title: 'Connected Systems & Tools',
     description:
-      'I build complete web applications—from the user interface to the database and backend. Whether it\'s an internal company tool or a customer-facing platform, I can handle the entire development process.',
+      'I connect the tools you already rely on—email, spreadsheets, databases, and client portals—so updates flow automatically instead of being copied by hand.',
     metrics: [
-      { label: 'Full-Stack Apps', value: '15+' },
-      { label: 'APIs Built', value: '20+' },
+      { label: 'Systems Built', value: '15+' },
+      { label: 'Integrations', value: '20+' },
     ],
     features: [
-      'Web Applications',
-      'User Interfaces',
-      'Backend Systems',
-      'Database Design',
+      'Tool Integration',
+      'Client Portals',
+      'Automated Sync',
+      'Organized Records',
     ],
   },
   {
     icon: Terminal,
-    title: 'Python Automation',
+    title: 'Workflow Automation',
     description:
-      'I create Python tools that automate repetitive work, connect different software, process data, and save hours of manual effort.',
+      'I replace repetitive tasks—like outreach follow-ups, file sorting, data cleanup, and monitoring checks—with reliable automations that save hours every week.',
     metrics: [
-      { label: 'Automations', value: '30+' },
-      { label: 'Scripts', value: '100+' },
+      { label: 'Workflows Built', value: '30+' },
+      { label: 'Automations', value: '100+' },
     ],
     features: [
       'Task Automation',
       'Data Processing',
-      'Software Integration',
+      'Scheduled Alerts',
       'Time Savings',
     ],
   },
   {
     icon: BarChart3,
-    title: 'Data Analytics',
+    title: 'Dashboards & Reporting',
     description:
-      'I turn raw data into clear dashboards and reports that help businesses understand performance and make better decisions.',
+      'I turn messy spreadsheets and scattered business numbers into clear, easy-to-read dashboards and automatic reports so you can see what matters quickly.',
     metrics: [
       { label: 'Dashboards', value: '25+' },
       { label: 'Reports', value: '40+' },
     ],
     features: [
-      'Data Dashboards',
-      'Business Reports',
+      'Live Dashboards',
+      'Automated Reports',
       'Performance Tracking',
-      'Decision Support',
+      'Clear Insights',
     ],
   },
   {
     icon: Building2,
-    title: 'Business Software',
+    title: 'Custom Business Software',
     description:
-      'I develop custom business software such as helpdesk systems, ticketing platforms, internal dashboards, and productivity tools tailored to how your team works.',
+      'I build straightforward business software—from monitoring dashboards and booking platforms to internal team tools—tailored to how your team actually works.',
     metrics: [
       { label: 'Platforms', value: '6+' },
       { label: 'Users Served', value: '500+' },
     ],
     features: [
-      'Custom Software',
-      'Team Tools',
-      'Productivity Apps',
-      'Workflow Systems',
+      'Custom Tools',
+      'Team Dashboards',
+      'Booking & Ops',
+      'Simple Interfaces',
     ],
   },
   {
     icon: PenLine,
-    title: 'Technical Writing',
+    title: 'Systems Guides & Training',
     description:
-      'I write clear technical documentation, software guides, API documentation, blog articles, and technical content that makes complex topics easier to understand.',
+      'I provide clear user guides, onboarding playbooks, and simple documentation so anyone on your team can understand and run what we build.',
     metrics: [
-      { label: 'Articles', value: '35+' },
-      { label: 'Guides', value: '20+' },
+      { label: 'Guides Written', value: '35+' },
+      { label: 'Playbooks', value: '20+' },
     ],
     features: [
-      'Documentation',
-      'Software Guides',
-      'API Docs',
-      'Technical Articles',
+      'Step-by-Step Guides',
+      'Team Playbooks',
+      'Clear Documentation',
+      'Smooth Handover',
     ],
   },
 ]
@@ -154,6 +154,7 @@ export interface Project {
   screenshots?: ProjectScreenshot[]
   featured: boolean
   variant: 'ai' | 'enterprise' | 'fullstack' | 'analytics' | 'desktop'
+  imageRight?: boolean
 }
 
 const FINANCE_SCREENSHOTS_BASE =
@@ -165,17 +166,17 @@ export const projects: Project[] = [
     title: 'Nexus IQ',
     subtitle: 'AI Knowledge Assistant',
     description:
-      'An AI assistant that helps employees quickly find company information, answer questions, search documents, and access internal knowledge from one place.',
+      'An AI assistant that helps employees find company information in seconds—answering questions, searching internal documents, and supporting daily operations from one place.',
     tech: ['Python', 'Streamlit', 'LangChain', 'Groq API', 'ChromaDB', 'SQLAlchemy'],
     features: [
-      'AI assistant & search',
-      'Analytics dashboards',
-      'Auth & role management',
-      'IT support workflows',
+      'Instant AI question answering',
+      'Company document search',
+      'Team analytics dashboard',
+      'Support workflow tools',
     ],
     metrics: [
-      { label: 'Query Latency', value: '<2s' },
-      { label: 'Knowledge Docs', value: '10K+' },
+      { label: 'Answer Speed', value: '<2s' },
+      { label: 'Docs Indexed', value: '10K+' },
     ],
     github: `${GITHUB_USER}/rag-chatbot`,
     screenshots: [
@@ -199,28 +200,82 @@ export const projects: Project[] = [
     variant: 'ai',
   },
   {
-    id: 'it-helpdesk',
-    title: 'IT Helpdesk Platform',
-    subtitle: 'Support & Ticket Management',
+    id: 'leon-bms',
+    title: 'Leon BMS',
+    subtitle: 'Smart Solar Monitoring & Automation',
     description:
-      'A modern helpdesk system where teams can report issues, track support tickets, monitor performance, and manage IT requests from one dashboard.',
-    tech: ['Python', 'Streamlit', 'SQLAlchemy', 'PostgreSQL', 'Pandas'],
+      'A real-time solar battery monitoring and automation system that tracks live power flow, estimates remaining backup runtime, checks battery health, and sends live readings to Android and the web.',
+    tech: ['Python', 'Android', 'Firebase', 'Modbus RTU', 'JavaScript', 'Chart.js'],
     features: [
-      'Ticket lifecycle management',
-      'SLA tracking',
-      'Admin dashboards',
-      'Workflow automation',
+      'Live power & charge gauge',
+      'Remote mobile & web dashboard',
+      'Automated battery health checks',
+      'Low-battery & cell balance alerts',
     ],
     metrics: [
-      { label: 'Ticket Types', value: '12+' },
-      { label: 'Resolution Rate', value: '94%' },
+      { label: 'Live Refresh', value: '2s' },
+      { label: 'Platforms', value: 'Android + Web' },
     ],
-    github: `${GITHUB_USER}/it-helpdesk-enterprise`,
+    demo: 'https://leo-solar-bms-a58d7.web.app/demo',
     screenshots: [
       {
-        src: '/projects/it-helpdesk-homepage.png',
-        alt: 'IT Helpdesk Platform homepage with dashboard overview and ticket management interface',
-        label: 'Homepage',
+        src: '/projects/leon-bms/overview.png',
+        alt: 'Leon BMS live circular battery gauge, voltage, solar input, and home load dashboard',
+        label: 'Live Gauge',
+      },
+      {
+        src: '/projects/leon-bms/battery.png',
+        alt: 'Leon BMS 8-cell LiFePO4 battery diagnostics, balance spread, and temperature sensors',
+        label: 'Cell Health',
+      },
+      {
+        src: '/projects/leon-bms/analytics.png',
+        alt: 'Leon BMS runtime forecast and daily solar harvest analytics chart',
+        label: 'Power Analytics',
+      },
+    ],
+    featured: true,
+    variant: 'analytics',
+  },
+  {
+    id: 'school-management-system',
+    title: 'School Management System',
+    subtitle: 'All-in-One School Operations Platform',
+    description:
+      'A central operations platform that replaces paper records and scattered spreadsheets—helping schools manage student records, schedules, staff workflows, and reports in one place.',
+    tech: ['Python', 'Django', 'React', 'PostgreSQL', 'Tailwind CSS'],
+    features: [
+      'Student record tracking',
+      'Schedule management',
+      'Admin workflows',
+      'Performance reporting',
+    ],
+    metrics: [
+      { label: 'Users', value: '1K+' },
+      { label: 'Modules', value: '10+' },
+    ],
+    github: `${GITHUB_USER}/school-management-system`,
+    demo: 'https://school-management-system-jana25knd-lemmanuel659-2201s-projects.vercel.app',
+    screenshots: [
+      {
+        src: '/projects/school/1.png',
+        alt: 'School Management System dashboard overview',
+        label: 'Dashboard',
+      },
+      {
+        src: '/projects/school/2.png',
+        alt: 'Student and staff management interface',
+        label: 'Management',
+      },
+      {
+        src: '/projects/school/3.png',
+        alt: 'Timetable and scheduling module',
+        label: 'Scheduling',
+      },
+      {
+        src: '/projects/school/4.png',
+        alt: 'Analytics and reporting view',
+        label: 'Analytics',
       },
     ],
     featured: true,
@@ -229,45 +284,88 @@ export const projects: Project[] = [
   {
     id: 'aurora-hotel',
     title: 'Aurora Grand',
-    subtitle: 'Hotel Management System',
+    subtitle: 'Hotel Booking & Operations Platform',
     description:
-      'A complete hotel management system that handles bookings, guest records, room management, and administration.',
+      'A complete hospitality platform that streamlines online room bookings, guest management, room inventory, and day-to-day hotel administration.',
     tech: ['Python', 'FastAPI', 'React', 'PostgreSQL', 'SQLAlchemy'],
     features: [
-      'Booking engine',
+      'Online booking engine',
       'Admin workflows',
-      'Room inventory',
+      'Room availability tracking',
       'Guest management',
     ],
     metrics: [
       { label: 'Modules', value: '8+' },
-      { label: 'API Endpoints', value: '45+' },
+      { label: 'Automated Flows', value: '45+' },
     ],
     github: `${GITHUB_USER}/aurora-grand-hotel-frontend`,
     githubSecondary: `${GITHUB_USER}/aurora-grand-hotel-backend`,
     demo: 'https://aurora-grand-hotel-frontend.vercel.app',
     screenshots: [
       {
-        src: '/projects/aurora-grand-hero.png',
-        alt: 'Aurora Grand luxury hotel landing page with hero section and property gallery',
+        src: '/projects/aurora-grand/0.png',
+        alt: 'Aurora Grand luxury hotel landing page',
         label: 'Landing Page',
+      },
+      {
+        src: '/projects/aurora-grand/1.png',
+        alt: 'Hotel Management System overview',
+        label: 'Overview',
+      },
+      {
+        src: '/projects/aurora-grand/2.png',
+        alt: 'Hotel booking engine',
+        label: 'Booking Engine',
+      },
+      {
+        src: '/projects/aurora-grand/3.png',
+        alt: 'Room inventory and guest management',
+        label: 'Management',
       },
     ],
     featured: true,
     variant: 'fullstack',
   },
   {
+    id: 'autosub',
+    title: 'AutoSub',
+    subtitle: 'Automated Video Subtitle Tool',
+    description:
+      'A desktop automation tool that transcribes video audio and generates clean, ready-to-publish subtitles automatically.',
+    tech: ['Python', 'OpenAI Whisper', 'PyQt', 'FFmpeg'],
+    features: [
+      'Auto transcription',
+      'Subtitle generation',
+      'Format conversion',
+      'Batch processing',
+    ],
+    metrics: [
+      { label: 'Accuracy', value: '98%' },
+      { label: 'Formats', value: '10+' },
+    ],
+    github: `${GITHUB_USER}/autosub`,
+    screenshots: [
+      {
+        src: '/projects/autosub/Clean and modern app interface.png',
+        alt: 'AutoSub clean and modern desktop application interface',
+        label: 'Main Interface',
+      },
+    ],
+    featured: true,
+    variant: 'desktop',
+  },
+  {
     id: 'finance-analyzer',
     title: 'Personal Finance Analyzer',
-    subtitle: 'AI-Powered Expense Intelligence',
+    subtitle: 'AI Expense Tracking & Insights',
     description:
-      'AI-powered analytics dashboard for intelligent expense categorization, anomaly detection, and financial insights visualization.',
+      'An AI-assisted analytics dashboard that automatically groups expenses, flags unusual spending, and turns financial records into clear visual reports.',
     tech: ['Python', 'Pandas', 'Streamlit', 'Scikit-learn', 'Plotly'],
     features: [
-      'Smart categorization',
-      'Anomaly detection',
+      'Automatic categorization',
+      'Unusual spend alerts',
       'Trend forecasting',
-      'Visual insights',
+      'Visual reports',
     ],
     metrics: [
       { label: 'Categories', value: '25+' },
@@ -295,45 +393,46 @@ export const projects: Project[] = [
     variant: 'analytics',
   },
   {
-    id: 'clipboard-intel',
-    title: 'Clipboard Manager',
-    subtitle: 'Desktop Productivity Tool',
+    id: 'leosync',
+    title: 'LeoSync',
+    subtitle: 'Automatic File Sync Tool',
     description:
-      'A desktop application that automatically saves everything you copy, making it easy to search, organize, and reuse text whenever you need it.',
-    tech: ['Python', 'PyQt', 'SQLite', 'Keyboard Hooks'],
+      'A lightweight desktop tool that keeps important team folders backed up and synchronized automatically in the background.',
+    tech: ['Python', 'PyQt', 'File Monitoring'],
     features: [
-      'Smart categorization',
-      'Quick retrieval',
-      'Search & filter',
-      'History management',
+      'Folder syncing',
+      'Automatic backups',
+      'Background running',
+      'Simple setup',
     ],
     metrics: [
-      { label: 'Items Stored', value: '1K+' },
-      { label: 'Retrieval', value: '<100ms' },
+      { label: 'Sync Speed', value: 'Fast' },
+      { label: 'Setup', value: '<1m' },
     ],
-    github: `${GITHUB_USER}/clipboardxfrontend`,
+    github: `${GITHUB_USER}/leosync`,
     screenshots: [
       {
-        src: '/projects/clipboardx-screenshot.png',
-        alt: 'Clipboard Manager main interface with clipboard history and smart categorization',
+        src: '/projects/leosync/Screenshot.png',
+        alt: 'LeoSync interface',
         label: 'Main Interface',
       },
     ],
     featured: false,
+    imageRight: true,
     variant: 'desktop',
   },
   {
     id: 'explorer-hook',
     title: 'Windows Explorer Hook',
-    subtitle: 'Tabbed File Explorer',
+    subtitle: 'Tabbed File Explorer Utility',
     description:
-      'A Windows desktop utility that merges multiple File Explorer windows into tabbed navigation for better file management.',
-    tech: ['C#', 'Win32 API', 'Shell Hooks', 'WPF'],
+      'A productivity utility that groups multiple Windows File Explorer windows into one clean tabbed workspace.',
+    tech: ['C#', 'Win32 API', 'Shell Integration', 'WPF'],
     features: [
       'Tabbed navigation',
-      'Instance merging',
+      'Automatic window grouping',
       'Session persistence',
-      'Low-level hooks',
+      'Lightweight background utility',
     ],
     metrics: [
       { label: 'Instances', value: 'Multi' },
@@ -471,39 +570,46 @@ export const techStackGroups = [
 
 export const journeyMilestones = [
   {
-    year: '2024',
-    title: 'AI Applications',
+    year: '2025 – 2026',
+    title: 'AI & Workflow Automation Consulting',
     description:
-      'Built AI-powered applications like Nexus IQ — combining AI assistants, knowledge search, and analytics to help teams work smarter.',
-    tags: ['AI Systems', 'LangChain', 'ChatGPT'],
+      'Partnering with teams to eliminate manual busywork through custom AI outreach assistants, connected workflows, and real-time monitoring systems like Leon BMS.',
+    tags: ['Workflow Automation', 'AI Assistants', 'Live Monitoring'],
+  },
+  {
+    year: '2024',
+    title: 'AI Knowledge Systems',
+    description:
+      'Built practical AI tools like Nexus IQ—helping teams search internal documents, answer questions quickly, and reduce repetitive support requests.',
+    tags: ['AI Systems', 'Document Search', 'Team Tools'],
   },
   {
     year: '2023',
-    title: 'Full-Stack Development',
+    title: 'Custom Business Platforms',
     description:
-      'Built helpdesk systems, hotel management platforms, and dashboards with authentication, workflows, and database integration.',
-    tags: ['Streamlit', 'SQLAlchemy', 'Dashboards'],
+      'Built end-to-end operations software—including hotel booking systems, school portals, and management dashboards tailored to client workflows.',
+    tags: ['Client Portals', 'Operations', 'Dashboards'],
   },
   {
     year: '2022',
-    title: 'Data Analytics Focus',
+    title: 'Dashboards & Business Reporting',
     description:
-      'Developed Power BI and Excel analytics solutions — creating dashboards, reports, and data pipelines to help businesses understand performance.',
-    tags: ['Power BI', 'Excel', 'Pandas'],
+      'Created Power BI and Excel reporting workflows that turned scattered business data into clear performance visibility for decision-makers.',
+    tags: ['Power BI', 'Excel', 'Reporting'],
   },
   {
     year: '2021',
-    title: 'Automation Tools',
+    title: 'Process & Task Automation',
     description:
-      'Created Python automation suites, desktop utilities, and workflow tools — saving hours of manual work across operations teams.',
-    tags: ['Python', 'Selenium', 'Automation'],
+      'Built automation suites and desktop utilities that eliminated hours of manual copying, file syncing, and repetitive operations work.',
+    tags: ['Automation', 'Time Savings', 'Tools'],
   },
   {
     year: '2020',
-    title: 'Programming Foundations',
+    title: 'Software & Data Foundations',
     description:
-      'Established core skills in Python development, SQL, APIs, and technical writing — building the foundation for software development.',
-    tags: ['Python', 'SQL', 'APIs'],
+      'Built core foundations across software development, databases, connected tools, and clear systems documentation.',
+    tags: ['Software', 'Data', 'Documentation'],
   },
 ]
 

@@ -4,9 +4,9 @@ import { ThemeProvider } from '@/components/theme-provider'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Leo Emmanuel — Python Developer • AI Engineer • Automation Specialist',
+  title: 'Leo Emmanuel — AI & Workflow Automation Consultant',
   description:
-    'Python developer and AI engineer building business software, AI solutions, automation tools, dashboards, and data-driven applications.',
+    'AI & Workflow Automation Consultant helping businesses save time, eliminate repetitive manual work, connect everyday tools, and build practical software and dashboards.',
   icons: {
     icon: [
       { url: '/icon-light-32x32.png', media: '(prefers-color-scheme: light)' },

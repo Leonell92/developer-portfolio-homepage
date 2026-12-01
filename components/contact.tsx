@@ -59,10 +59,10 @@ export default function Contact() {
             Get in Touch
           </span>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-semibold text-[#f8fafc] tracking-tight text-balance mb-4">
-            Have a Project in Mind? Let&apos;s Talk.
+            Got a Slow Manual Process? Let&apos;s Simplify It.
           </h2>
           <p className="text-[#cbd5e1] text-lg max-w-2xl mx-auto">
-            Need an AI solution, business application, automation tool, dashboard, or technical content? I'd love to hear about your project and discuss how I can help.
+            Tell me which tasks take your team too much time each week, and I&apos;ll share simple, practical ways AI or automation can help.
           </p>
         </div>
 

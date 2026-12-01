@@ -18,7 +18,7 @@ export default function Projects() {
         <SectionHeader
           label="Featured Work"
           title="Featured Projects"
-          description="Here are some of the software projects I've built—from AI assistants and business applications to automation tools and data dashboards."
+          description="Practical AI assistants, live monitoring systems, business tools, and dashboards built to save time and simplify daily operations."
         />
 
         <div className="space-y-20">
@@ -157,14 +157,16 @@ export default function Projects() {
 
                 {/* Image / mockup */}
                 {project.screenshots ? (
-                  <div className="p-4 sm:p-5 md:p-6">
+                  <div className={cn("p-4 sm:p-5 md:p-6", project.imageRight && "md:order-last")}>
                     <ProjectVisual project={project} />
                   </div>
                 ) : (
-                  <ProjectVisual
-                    project={project}
-                    mockupClassName="rounded-none border-0 aspect-[16/9]"
-                  />
+                  <div className={cn(project.imageRight && "md:order-last")}>
+                    <ProjectVisual
+                      project={project}
+                      mockupClassName="rounded-none border-0 aspect-[16/9]"
+                    />
+                  </div>
                 )}
 
                 {/* Content */}

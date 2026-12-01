@@ -28,16 +28,16 @@ export default function Hero() {
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-sky opacity-75" />
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-sky" />
               </span>
-              Available for AI, software &amp; automation projects
+              Available for AI &amp; workflow automation consulting
             </div>
 
             <h1 className="text-4xl sm:text-5xl lg:text-[3.25rem] font-semibold leading-[1.1] tracking-tight text-[#f8fafc] text-balance">
-              Building Smart Software, AI Solutions &amp;{' '}
-              <span className="gradient-text">Automation</span>
+              Helping Businesses Save Time with Practical{' '}
+              <span className="gradient-text">AI &amp; Automation</span>
             </h1>
 
             <p className="text-lg text-[#cbd5e1] leading-relaxed max-w-xl">
-              I help businesses and teams save time by building AI tools, business software, automation systems, dashboards, and modern web applications that solve real problems.
+              I help growing teams eliminate repetitive manual work, connect their everyday tools, and build simple AI assistants, dashboards, and custom software that keep daily operations running smoothly.
             </p>
 
             <div className="flex flex-col sm:flex-row flex-wrap gap-3">
@@ -55,16 +55,16 @@ export default function Hero() {
               >
                 <Link href="#contact">
                   <Mail className="w-4 h-4 mr-1.5" />
-                  Contact Me
+                  Start a Conversation
                 </Link>
               </Button>
             </div>
 
             <div className="flex flex-wrap gap-6 pt-2">
               {[
-                { icon: Cpu, label: 'AI Solutions' },
-                { icon: Database, label: 'Software Development' },
-                { icon: Activity, label: 'Process Automation' },
+                { icon: Activity, label: 'Workflow Automation' },
+                { icon: Cpu, label: 'AI Assistants' },
+                { icon: Database, label: 'Custom Business Tools' },
               ].map(({ icon: Icon, label }) => (
                 <div key={label} className="flex items-center gap-2 text-sm text-[#cbd5e1]">
                   <Icon className="w-4 h-4 text-sky" />

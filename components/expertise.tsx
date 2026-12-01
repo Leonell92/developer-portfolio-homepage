@@ -74,13 +74,13 @@ function FeaturedVisual({ title }: { title: string }) {
     return () => clearInterval(id)
   }, [])
 
-  if (title === 'AI Engineering') {
+  if (title === 'AI Assistants & Support') {
     const nodes = [
-      { cx: 60, cy: 55, label: 'NLP' },
-      { cx: 175, cy: 30, label: 'LLM' },
-      { cx: 260, cy: 70, label: 'Vector' },
-      { cx: 175, cy: 120, label: 'Embed' },
-      { cx: 80, cy: 135, label: 'Search' },
+      { cx: 60, cy: 55, label: 'Inbox' },
+      { cx: 175, cy: 30, label: 'AI Assistant' },
+      { cx: 260, cy: 70, label: 'Docs' },
+      { cx: 175, cy: 120, label: 'Answers' },
+      { cx: 80, cy: 135, label: 'Support' },
     ]
     const links = [[0, 1], [1, 2], [2, 3], [3, 4], [4, 0], [1, 3]]
     return (
@@ -94,25 +94,25 @@ function FeaturedVisual({ title }: { title: string }) {
             <text x={n.cx} y={n.cy + 20} textAnchor="middle" fill="rgba(255,255,255,0.5)" fontSize="8" fontFamily="system-ui">{n.label}</text>
           </g>
         ))}
-        <text x="160" y="155" textAnchor="middle" fill="rgba(56,189,248,0.4)" fontSize="9" fontFamily="system-ui">Semantic Search · Knowledge Systems · LLM Synthesis</text>
+        <text x="160" y="155" textAnchor="middle" fill="rgba(56,189,248,0.4)" fontSize="9" fontFamily="system-ui">Instant Answers · Document Search · Smart Support</text>
       </svg>
     )
   }
 
-  if (title === 'Full Stack Systems') {
+  if (title === 'Connected Systems & Tools') {
     return (
       <svg viewBox="0 0 320 160" className="w-full h-full">
         <rect x="40" y="40" width="60" height="80" rx="4" fill="#1e3a5f" stroke="#8b5cf6" strokeWidth="1" opacity="0.6" />
-        <text x="70" y="83" textAnchor="middle" fill="#8b5cf6" fontSize="10" fontFamily="system-ui" fontWeight="bold">Client</text>
+        <text x="70" y="83" textAnchor="middle" fill="#8b5cf6" fontSize="10" fontFamily="system-ui" fontWeight="bold">Portal</text>
         
         <rect x="130" y="20" width="60" height="120" rx="4" fill="#1e3a5f" stroke="#38bdf8" strokeWidth="1" opacity="0.8" />
-        <text x="160" y="83" textAnchor="middle" fill="#38bdf8" fontSize="10" fontFamily="system-ui" fontWeight="bold">API Gateway</text>
+        <text x="160" y="83" textAnchor="middle" fill="#38bdf8" fontSize="10" fontFamily="system-ui" fontWeight="bold">Sync Hub</text>
 
         <rect x="220" y="30" width="60" height="40" rx="4" fill="#1e3a5f" stroke="#10b981" strokeWidth="1" opacity="0.6" />
-        <text x="250" y="53" textAnchor="middle" fill="#10b981" fontSize="9" fontFamily="system-ui">Auth</text>
+        <text x="250" y="53" textAnchor="middle" fill="#10b981" fontSize="9" fontFamily="system-ui">Inbox / CRM</text>
 
         <rect x="220" y="90" width="60" height="40" rx="4" fill="#1e3a5f" stroke="#f59e0b" strokeWidth="1" opacity="0.6" />
-        <text x="250" y="113" textAnchor="middle" fill="#f59e0b" fontSize="9" fontFamily="system-ui">Database</text>
+        <text x="250" y="113" textAnchor="middle" fill="#f59e0b" fontSize="9" fontFamily="system-ui">Records</text>
 
         <motion.path d="M100 80 L130 80" stroke="#38bdf8" strokeWidth="1.5" strokeDasharray="4 4" animate={{ strokeDashoffset: [8, 0] }} transition={{ duration: 1, repeat: Infinity, ease: 'linear' }} />
         <motion.path d="M190 50 L220 50" stroke="#10b981" strokeWidth="1.5" strokeDasharray="4 4" animate={{ strokeDashoffset: [8, 0] }} transition={{ duration: 1, repeat: Infinity, ease: 'linear' }} />
@@ -121,7 +121,7 @@ function FeaturedVisual({ title }: { title: string }) {
     )
   }
 
-  if (title === 'Python Automation') {
+  if (title === 'Workflow Automation') {
     return (
       <div className="w-full h-full flex items-center justify-center p-4">
         <div className="w-full max-w-[240px] bg-[#0b1023] rounded-lg border border-emerald-500/30 overflow-hidden shadow-lg">
@@ -131,11 +131,11 @@ function FeaturedVisual({ title }: { title: string }) {
             <div className="w-2 h-2 rounded-full bg-emerald-500/80" />
           </div>
           <div className="p-3 font-mono text-[10px] text-emerald-400/80 space-y-1.5">
-            <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.2 }}>$ python orchestrator.py</motion.div>
-            <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.6 }} className="text-emerald-300">&gt; Starting nightly ETL pipeline...</motion.div>
-            <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.0 }}>[1/3] Extracting data from source</motion.div>
-            <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.4 }}>[2/3] Applying transformations</motion.div>
-            <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.8 }} className="text-sky-400">✓ Pipeline completed in 1.2s</motion.div>
+            <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.2 }}>Daily Operations Sync</motion.div>
+            <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.6 }} className="text-emerald-300">&gt; Checking new leads &amp; messages...</motion.div>
+            <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.0 }}>[1/3] Updating client spreadsheets</motion.div>
+            <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.4 }}>[2/3] Sending scheduled updates</motion.div>
+            <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.8 }} className="text-sky-400">✓ Done automatically (0 manual steps)</motion.div>
             <motion.div initial={{ opacity: 0 }} animate={{ opacity: [0, 1, 0] }} transition={{ delay: 2.2, repeat: Infinity, duration: 1 }} className="w-2 h-3 bg-emerald-400" />
           </div>
         </div>
@@ -143,7 +143,7 @@ function FeaturedVisual({ title }: { title: string }) {
     )
   }
 
-  if (title === 'Data Analytics') {
+  if (title === 'Dashboards & Reporting') {
     return (
       <svg viewBox="0 0 320 160" className="w-full h-full">
         <line x1="40" y1="130" x2="280" y2="130" stroke="rgba(255,255,255,0.2)" strokeWidth="1" />
@@ -170,7 +170,7 @@ function FeaturedVisual({ title }: { title: string }) {
     )
   }
 
-  if (title === 'Business Software') {
+  if (title === 'Custom Business Software') {
     return (
       <div className="w-full h-full flex gap-3 items-center justify-center p-4">
         {[
@@ -192,7 +192,7 @@ function FeaturedVisual({ title }: { title: string }) {
     )
   }
 
-  // Technical Writing
+  // Systems Guides & Training
   return (
     <div className="w-full h-full flex justify-center items-center p-4">
       <motion.div className="w-32 h-40 bg-white/10 rounded-lg border border-white/20 p-4 flex flex-col gap-3 relative overflow-hidden"
@@ -214,20 +214,20 @@ function FeaturedVisual({ title }: { title: string }) {
 }
 
 /* ─────────────────────────────────────────────────────────────
-   AI Engineering — featured card with mini dashboard
+   AI Assistants & Support — featured card with mini dashboard
 ───────────────────────────────────────────────────────────── */
 const cardAccents: Record<string, { from: string; to: string; iconBg: string; iconColor: string; dot: string; glow: string }> = {
-  'AI Engineering':      { from: 'from-sky-400/20', to: 'to-blue-400/10',     iconBg: 'from-sky-400/20 to-violet-400/10', iconColor: 'text-sky-500', dot: 'bg-sky-400', glow: 'from-sky-400/40 via-cyan-300/10 to-violet-400/20' },
-  'Full Stack Systems':  { from: 'from-violet-400/20', to: 'to-blue-400/10',   iconBg: 'from-violet-400/15 to-transparent', iconColor: 'text-violet-500', dot: 'bg-violet-400', glow: 'from-violet-400/40 via-fuchsia-300/10 to-blue-400/20' },
-  'Python Automation':   { from: 'from-emerald-400/20', to: 'to-teal-400/10',  iconBg: 'from-emerald-400/15 to-transparent', iconColor: 'text-emerald-500', dot: 'bg-emerald-400', glow: 'from-emerald-400/40 via-teal-300/10 to-cyan-400/20' },
-  'Data Analytics':      { from: 'from-amber-400/20', to: 'to-orange-400/10',  iconBg: 'from-amber-400/15 to-transparent', iconColor: 'text-amber-500', dot: 'bg-amber-400', glow: 'from-amber-400/40 via-yellow-300/10 to-orange-400/20' },
-  'Business Software':   { from: 'from-cyan-400/20', to: 'to-sky-400/10',      iconBg: 'from-cyan-400/15 to-transparent', iconColor: 'text-cyan-500', dot: 'bg-cyan-400', glow: 'from-cyan-400/40 via-sky-300/10 to-blue-400/20' },
-  'Technical Writing':   { from: 'from-rose-400/20', to: 'to-pink-400/10',     iconBg: 'from-rose-400/15 to-transparent', iconColor: 'text-rose-500', dot: 'bg-rose-400', glow: 'from-rose-400/40 via-pink-300/10 to-purple-400/20' },
+  'AI Assistants & Support':   { from: 'from-sky-400/20', to: 'to-blue-400/10',     iconBg: 'from-sky-400/20 to-violet-400/10', iconColor: 'text-sky-500', dot: 'bg-sky-400', glow: 'from-sky-400/40 via-cyan-300/10 to-violet-400/20' },
+  'Connected Systems & Tools': { from: 'from-violet-400/20', to: 'to-blue-400/10',   iconBg: 'from-violet-400/15 to-transparent', iconColor: 'text-violet-500', dot: 'bg-violet-400', glow: 'from-violet-400/40 via-fuchsia-300/10 to-blue-400/20' },
+  'Workflow Automation':       { from: 'from-emerald-400/20', to: 'to-teal-400/10',  iconBg: 'from-emerald-400/15 to-transparent', iconColor: 'text-emerald-500', dot: 'bg-emerald-400', glow: 'from-emerald-400/40 via-teal-300/10 to-cyan-400/20' },
+  'Dashboards & Reporting':    { from: 'from-amber-400/20', to: 'to-orange-400/10',  iconBg: 'from-amber-400/15 to-transparent', iconColor: 'text-amber-500', dot: 'bg-amber-400', glow: 'from-amber-400/40 via-yellow-300/10 to-orange-400/20' },
+  'Custom Business Software':  { from: 'from-cyan-400/20', to: 'to-sky-400/10',      iconBg: 'from-cyan-400/15 to-transparent', iconColor: 'text-cyan-500', dot: 'bg-cyan-400', glow: 'from-cyan-400/40 via-sky-300/10 to-blue-400/20' },
+  'Systems Guides & Training': { from: 'from-rose-400/20', to: 'to-pink-400/10',     iconBg: 'from-rose-400/15 to-transparent', iconColor: 'text-rose-500', dot: 'bg-rose-400', glow: 'from-rose-400/40 via-pink-300/10 to-purple-400/20' },
 }
 
 function FeaturedAICard({ item }: { item: typeof expertiseItems[0] }) {
   const Icon = item.icon
-  const accent = cardAccents[item.title] || cardAccents['AI Engineering']
+  const accent = cardAccents[item.title] || cardAccents['AI Assistants & Support']
   
   // Use a stable key to force re-animation when item changes
   const valueKey = item.title
@@ -319,7 +319,7 @@ function FeaturedAICard({ item }: { item: typeof expertiseItems[0] }) {
 ───────────────────────────────────────────────────────────── */
 function CapCard({ item, onClick, isActive }: { item: typeof expertiseItems[0]; onClick: () => void; isActive: boolean }) {
   const Icon = item.icon
-  const accent = cardAccents[item.title] ?? cardAccents['Business Software']
+  const accent = cardAccents[item.title] ?? cardAccents['Custom Business Software']
 
   return (
     <motion.button
@@ -400,17 +400,17 @@ export default function Expertise() {
         <div className="flex flex-col items-center text-center mb-20 animate-fade-up">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-sky-50 border border-sky-200/80 text-sky-600 text-xs font-semibold uppercase tracking-[0.18em] mb-6">
             <Sparkles className="w-3 h-3" />
-            Interactive Portfolio
+            How I Help
           </div>
 
           <h2 className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-[#071739] leading-tight mb-5 relative inline-block">
-            What I Can&nbsp;
+            How I Help&nbsp;
             <span className="relative">
               <span
                 className="bg-clip-text text-transparent"
                 style={{ backgroundImage: 'linear-gradient(135deg, #0ea5e9, #38bdf8 40%, #818cf8)' }}
               >
-                Help You Build
+                Your Business
               </span>
               {/* animated underline glow */}
               <motion.div
@@ -431,7 +431,7 @@ export default function Expertise() {
           </h2>
 
           <p className="text-lg text-[#64748B] max-w-2xl mx-auto leading-relaxed">
-            Explore the services I offer, the technologies I use, and some of the projects I've built.
+            Simple, practical solutions designed to save your team hours every week—without unnecessary complexity.
           </p>
         </div>
 
@@ -481,11 +481,11 @@ export default function Expertise() {
         {/* operational status bar */}
         <div className="mt-8 flex items-center justify-center gap-3 animate-fade-up" style={{ animationDelay: '0.8s', animationFillMode: 'both' }}>
           <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-          <span className="text-xs text-slate-400 tracking-wide">All systems operational</span>
+          <span className="text-xs text-slate-400 tracking-wide">Practical setup</span>
           <span className="text-xs text-slate-300">·</span>
-          <span className="text-xs text-slate-400 tracking-wide">Production-ready infrastructure</span>
+          <span className="text-xs text-slate-400 tracking-wide">Built around your workflow</span>
           <span className="text-xs text-slate-300">·</span>
-          <span className="text-xs text-slate-400 tracking-wide">Built for real use</span>
+          <span className="text-xs text-slate-400 tracking-wide">Real time savings</span>
         </div>
       </div>
     </section>

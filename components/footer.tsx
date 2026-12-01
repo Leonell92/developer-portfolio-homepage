@@ -10,7 +10,7 @@ export default function Footer() {
             <p className="font-semibold text-foreground">{siteConfig.name}</p>
             <p className="text-sm text-muted-foreground mt-1">{siteConfig.title}</p>
             <p className="text-xs text-muted-foreground mt-4 max-w-xs">
-              Building AI solutions, business software, automation tools, and data-driven applications.
+              Helping businesses save time with practical AI assistants, workflow automation, and custom software.
             </p>
           </div>
           <nav className="flex flex-wrap gap-x-6 gap-y-2">
@@ -27,7 +27,7 @@ export default function Footer() {
         </div>
         <div className="mt-10 pt-6 border-t border-border flex flex-col sm:flex-row justify-between gap-2 text-xs text-muted-foreground">
           <p>© {new Date().getFullYear()} {siteConfig.name}. All rights reserved.</p>
-          <p>Engineered with precision · Deployed with purpose</p>
+          <p>Simple solutions · Built for everyday operations</p>
         </div>
       </div>
     </footer>
