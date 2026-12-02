@@ -128,7 +128,12 @@ export default function Projects() {
           ))}
         </div>
 
-        <div className="mt-20 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        {secondary.length > 0 && (
+          <div className="mt-20">
+            <h3 className="text-lg font-semibold text-foreground/90 mb-6">
+              Additional Business Platforms
+            </h3>
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
           {secondary.map((project, index) => (
             <ScrollReveal
               key={project.id}
@@ -208,22 +213,37 @@ export default function Projects() {
                       </span>
                     ))}
                   </div>
-                  {project.github && (
-                    <a
-                      href={project.github}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center text-sm text-sky font-medium"
-                    >
-                      View on GitHub
-                      <ArrowUpRight className="w-4 h-4 ml-0.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
-                    </a>
-                  )}
+                  <div className="flex flex-wrap gap-4">
+                    {project.demo && (
+                      <a
+                        href={project.demo}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center text-sm text-sky font-medium"
+                      >
+                        Live Demo
+                        <ArrowUpRight className="w-4 h-4 ml-0.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+                      </a>
+                    )}
+                    {project.github && (
+                      <a
+                        href={project.github}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center text-sm text-muted-foreground hover:text-sky font-medium"
+                      >
+                        View on GitHub
+                        <ArrowUpRight className="w-4 h-4 ml-0.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+                      </a>
+                    )}
+                  </div>
                 </div>
               </article>
             </ScrollReveal>
           ))}
-        </div>
+            </div>
+          </div>
+        )}
 
       </div>
     </section>

@@ -200,6 +200,43 @@ export const projects: Project[] = [
     variant: 'ai',
   },
   {
+    id: 'outreach-iq',
+    title: 'Outreach IQ',
+    subtitle: 'AI Lead Discovery & Outreach Automation',
+    description:
+      'An end-to-end outreach automation platform that turns unstructured lead feeds into verified business contacts, drafts personalized consultative emails with AI, and manages scheduled sending with open and bounce tracking.',
+    tech: ['Python', 'PySide6', 'Playwright', 'Brevo API', 'Async Scraping', 'Excel Sync'],
+    features: [
+      'Automated contact enrichment',
+      'AI consultative email drafting',
+      'Staggered multi-sender scheduling',
+      'Live open & bounce tracking',
+    ],
+    metrics: [
+      { label: 'Leads Processed', value: '1,400+' },
+      { label: 'Verified Contacts', value: '400+' },
+    ],
+    screenshots: [
+      {
+        src: '/projects/outreach-iq/dashboard.png',
+        alt: 'Outreach IQ dashboard with discovery metrics, pipeline status, and live activity feed',
+        label: 'Dashboard',
+      },
+      {
+        src: '/projects/outreach-iq/ai-workspace.png',
+        alt: 'Outreach IQ AI Workspace with batch prompt generation and draft review queue',
+        label: 'AI Workspace',
+      },
+      {
+        src: '/projects/outreach-iq/discovery.png',
+        alt: 'Outreach IQ Email Discovery table showing verified company contacts and confidence scores',
+        label: 'Email Discovery',
+      },
+    ],
+    featured: true,
+    variant: 'ai',
+  },
+  {
     id: 'leon-bms',
     title: 'Leon BMS',
     subtitle: 'Smart Solar Monitoring & Automation',
@@ -236,6 +273,34 @@ export const projects: Project[] = [
     ],
     featured: true,
     variant: 'analytics',
+  },
+  {
+    id: 'autosub',
+    title: 'AutoSub',
+    subtitle: 'Automated Video Subtitle Tool',
+    description:
+      'An AI desktop automation tool that transcribes video audio and generates clean, ready-to-publish subtitles automatically.',
+    tech: ['Python', 'OpenAI Whisper', 'PyQt', 'FFmpeg'],
+    features: [
+      'Auto transcription',
+      'Subtitle generation',
+      'Format conversion',
+      'Batch processing',
+    ],
+    metrics: [
+      { label: 'Accuracy', value: '98%' },
+      { label: 'Formats', value: '10+' },
+    ],
+    github: `${GITHUB_USER}/autosub`,
+    screenshots: [
+      {
+        src: '/projects/autosub/Clean and modern app interface.png',
+        alt: 'AutoSub clean and modern desktop application interface',
+        label: 'Main Interface',
+      },
+    ],
+    featured: true,
+    variant: 'desktop',
   },
   {
     id: 'school-management-system',
@@ -278,7 +343,7 @@ export const projects: Project[] = [
         label: 'Analytics',
       },
     ],
-    featured: true,
+    featured: false,
     variant: 'enterprise',
   },
   {
@@ -323,131 +388,9 @@ export const projects: Project[] = [
         label: 'Management',
       },
     ],
-    featured: true,
-    variant: 'fullstack',
-  },
-  {
-    id: 'autosub',
-    title: 'AutoSub',
-    subtitle: 'Automated Video Subtitle Tool',
-    description:
-      'A desktop automation tool that transcribes video audio and generates clean, ready-to-publish subtitles automatically.',
-    tech: ['Python', 'OpenAI Whisper', 'PyQt', 'FFmpeg'],
-    features: [
-      'Auto transcription',
-      'Subtitle generation',
-      'Format conversion',
-      'Batch processing',
-    ],
-    metrics: [
-      { label: 'Accuracy', value: '98%' },
-      { label: 'Formats', value: '10+' },
-    ],
-    github: `${GITHUB_USER}/autosub`,
-    screenshots: [
-      {
-        src: '/projects/autosub/Clean and modern app interface.png',
-        alt: 'AutoSub clean and modern desktop application interface',
-        label: 'Main Interface',
-      },
-    ],
-    featured: true,
-    variant: 'desktop',
-  },
-  {
-    id: 'finance-analyzer',
-    title: 'Personal Finance Analyzer',
-    subtitle: 'AI Expense Tracking & Insights',
-    description:
-      'An AI-assisted analytics dashboard that automatically groups expenses, flags unusual spending, and turns financial records into clear visual reports.',
-    tech: ['Python', 'Pandas', 'Streamlit', 'Scikit-learn', 'Plotly'],
-    features: [
-      'Automatic categorization',
-      'Unusual spend alerts',
-      'Trend forecasting',
-      'Visual reports',
-    ],
-    metrics: [
-      { label: 'Categories', value: '25+' },
-      { label: 'Accuracy', value: '92%' },
-    ],
-    github: `${GITHUB_USER}/personal-finance-analyzer`,
-    screenshots: [
-      {
-        src: `${FINANCE_SCREENSHOTS_BASE}/dashboard-overview.png`,
-        alt: 'Personal Finance Analyzer dashboard overview with key metrics',
-        label: 'Command Center',
-      },
-      {
-        src: `${FINANCE_SCREENSHOTS_BASE}/financial-overview.png`,
-        alt: 'Financial overview with spending trends and anomaly insights',
-        label: 'Deep Dive',
-      },
-      {
-        src: `${FINANCE_SCREENSHOTS_BASE}/budget-tracker.png`,
-        alt: 'Budget tracker with targets and cash flow progress',
-        label: 'Budget Tracker',
-      },
-    ],
-    featured: false,
-    variant: 'analytics',
-  },
-  {
-    id: 'leosync',
-    title: 'LeoSync',
-    subtitle: 'Automatic File Sync Tool',
-    description:
-      'A lightweight desktop tool that keeps important team folders backed up and synchronized automatically in the background.',
-    tech: ['Python', 'PyQt', 'File Monitoring'],
-    features: [
-      'Folder syncing',
-      'Automatic backups',
-      'Background running',
-      'Simple setup',
-    ],
-    metrics: [
-      { label: 'Sync Speed', value: 'Fast' },
-      { label: 'Setup', value: '<1m' },
-    ],
-    github: `${GITHUB_USER}/leosync`,
-    screenshots: [
-      {
-        src: '/projects/leosync/Screenshot.png',
-        alt: 'LeoSync interface',
-        label: 'Main Interface',
-      },
-    ],
     featured: false,
     imageRight: true,
-    variant: 'desktop',
-  },
-  {
-    id: 'explorer-hook',
-    title: 'Windows Explorer Hook',
-    subtitle: 'Tabbed File Explorer Utility',
-    description:
-      'A productivity utility that groups multiple Windows File Explorer windows into one clean tabbed workspace.',
-    tech: ['C#', 'Win32 API', 'Shell Integration', 'WPF'],
-    features: [
-      'Tabbed navigation',
-      'Automatic window grouping',
-      'Session persistence',
-      'Lightweight background utility',
-    ],
-    metrics: [
-      { label: 'Instances', value: 'Multi' },
-      { label: 'Overhead', value: 'Minimal' },
-    ],
-    github: `${GITHUB_USER}/win-explorer-hook`,
-    screenshots: [
-      {
-        src: '/projects/win-explorer-hook.png',
-        alt: 'WinExplorerHook settings UI with hook control, startup options, and system compatibility',
-        label: 'Settings',
-      },
-    ],
-    featured: false,
-    variant: 'desktop',
+    variant: 'fullstack',
   },
 ]
 
