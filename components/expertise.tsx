@@ -1,6 +1,6 @@
 'use client'
 
-import { useRef, useEffect, useState } from 'react'
+import { useEffect, useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import {
   Brain, Layers, Terminal, BarChart3, Building2, PenLine,
@@ -10,25 +10,10 @@ import {
 import { expertiseItems } from '@/lib/portfolio-data'
 
 /* ─────────────────────────────────────────────────────────────
-   Tiny animated number counter
+   Metric value display (renders real target immediately on SSR)
 ───────────────────────────────────────────────────────────── */
-function CountUp({ target, suffix = '', valueKey }: { target: number; suffix?: string; valueKey?: string }) {
-  const [count, setCount] = useState(0)
-  const ref = useRef<HTMLSpanElement>(null)
-  
-  useEffect(() => {
-    let start = 0
-    const duration = 1000
-    const step = (timestamp: number, startTime: number) => {
-      const progress = Math.min((timestamp - startTime) / duration, 1)
-      const ease = 1 - Math.pow(1 - progress, 3)
-      setCount(Math.floor(ease * target))
-      if (progress < 1) requestAnimationFrame((ts) => step(ts, startTime))
-    }
-    requestAnimationFrame((ts) => step(ts, ts))
-  }, [target, valueKey])
-
-  return <span ref={ref}>{count}{suffix}</span>
+function CountUp({ target, suffix = '' }: { target: number; suffix?: string; valueKey?: string }) {
+  return <span>{target}{suffix}</span>
 }
 
 /* ─────────────────────────────────────────────────────────────
