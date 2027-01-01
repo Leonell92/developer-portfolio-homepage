@@ -1,7 +1,7 @@
 'use client'
 
 import { useState } from 'react'
-import { Github, Linkedin, Mail, Send } from 'lucide-react'
+import { ArrowUpRight, Calendar, Github, Linkedin, Mail, Send } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { Textarea } from '@/components/ui/textarea'
@@ -138,6 +138,23 @@ export default function Contact() {
           </form>
 
           <div className="lg:col-span-2 flex flex-col gap-4">
+            <a
+              href={siteConfig.bookingUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center justify-between gap-4 p-4 rounded-xl bg-sky/10 border border-sky/30 hover:border-sky/60 hover:bg-sky/15 transition-colors group"
+            >
+              <div className="flex items-center gap-4">
+                <div className="p-2.5 rounded-lg bg-sky text-[#0b1023]">
+                  <Calendar className="w-5 h-5" />
+                </div>
+                <div>
+                  <p className="text-xs text-sky font-medium">Fastest Option · 15 Min</p>
+                  <p className="text-sm text-[#f8fafc] font-semibold">Book AI &amp; Workflow Audit</p>
+                </div>
+              </div>
+              <ArrowUpRight className="w-4 h-4 text-sky shrink-0 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
+            </a>
             <a
               href={`mailto:${siteConfig.email}`}
               className="flex items-center gap-4 p-4 rounded-xl glass-surface border border-white/10 hover:border-sky/30 transition-colors group"

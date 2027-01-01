@@ -14,6 +14,7 @@ export const siteConfig = {
   name: 'Leo Emmanuel',
   title: 'AI & Workflow Automation Consultant',
   email: 'Lemmanuel659@gmail.com',
+  bookingUrl: 'https://cal.com/leo-emmanuel/15min',
   github: GITHUB_USER,
   linkedin: 'https://www.linkedin.com/in/eze-emmanuel-550488150/',
   resumeUrl: '/resume.pdf',
@@ -161,6 +162,92 @@ const FINANCE_SCREENSHOTS_BASE =
   'https://raw.githubusercontent.com/Leonell92/personal-finance-analyzer/main/screenshots'
 
 export const projects: Project[] = [
+  {
+    id: 'triageflow',
+    title: 'TriageFlow',
+    subtitle: 'AI Customer Inbox & Lead Helper',
+    description:
+      'A central inbox that brings together customer emails, WhatsApp messages, and web chats—drafting replies from your company rules, flagging urgent issues for teammates, and saving clean lead records to your CRM.',
+    tech: ['Next.js', 'TypeScript', 'Tailwind CSS', 'OpenAI API', 'Rule Engine', 'CSV Export'],
+    features: [
+      'Unified multi-channel inbox',
+      'Rule-backed reply drafts',
+      'Urgent handoff alerts',
+      'Clean CRM & CSV sync',
+    ],
+    metrics: [
+      { label: 'Draft Speed', value: '0.5s' },
+      { label: 'Rule Match', value: '95%' },
+    ],
+    demo: 'https://triageflow-ai-agent.vercel.app',
+    screenshots: [
+      {
+        src: '/projects/triageflow/inbox.png',
+        alt: 'TriageFlow customer inbox showing multi-channel messages, suggested reply, and customer details',
+        label: 'Inbox',
+      },
+      {
+        src: '/projects/triageflow/reports.png',
+        alt: 'TriageFlow reports dashboard with draft speed, priority chart, and message breakdown',
+        label: 'Reports',
+      },
+      {
+        src: '/projects/triageflow/crm-log.png',
+        alt: 'TriageFlow CRM log showing saved customer records, status filters, and CSV export',
+        label: 'CRM Log',
+      },
+      {
+        src: '/projects/triageflow/company-rules.png',
+        alt: 'TriageFlow company rules editor for pricing, security, and support guidelines',
+        label: 'Company Rules',
+      },
+    ],
+    featured: true,
+    variant: 'ai',
+  },
+  {
+    id: 'ledgerflow',
+    title: 'LedgerFlow',
+    subtitle: 'AI Invoice & Document Processing Agent',
+    description:
+      'Drops in PDF invoices, receipts, purchase orders, and client forms—extracting line items, checking the math, catching duplicate bills or price spikes, and exporting clean rows straight to Excel or CSV.',
+    tech: ['Next.js', 'TypeScript', 'Tailwind CSS', 'unpdf', 'OpenAI API', 'Excel / CSV'],
+    features: [
+      'PDF & form field extraction',
+      'Math & duplicate bill checks',
+      'Price-jump & overdue alerts',
+      '1-click Excel & CSV export',
+    ],
+    metrics: [
+      { label: 'Checks Run', value: '5 Auto' },
+      { label: 'Speed', value: '0.4s / file' },
+    ],
+    demo: 'https://ledgerflow-invoice-agent.vercel.app',
+    screenshots: [
+      {
+        src: '/projects/ledgerflow/documents.png',
+        alt: 'LedgerFlow document review workspace showing extracted line items, flagged math error, and 1-click approval',
+        label: 'Documents',
+      },
+      {
+        src: '/projects/ledgerflow/reports.png',
+        alt: 'LedgerFlow spend and exceptions dashboard with category breakdown and recent document totals',
+        label: 'Spend & Reports',
+      },
+      {
+        src: '/projects/ledgerflow/export-log.png',
+        alt: 'LedgerFlow approved records log with Excel and CSV export actions',
+        label: 'Export Log',
+      },
+      {
+        src: '/projects/ledgerflow/rules.png',
+        alt: 'LedgerFlow validation rules editor for price jump limits and PO thresholds',
+        label: 'Rules',
+      },
+    ],
+    featured: true,
+    variant: 'analytics',
+  },
   {
     id: 'nexus-iq',
     title: 'Nexus IQ',
@@ -319,8 +406,7 @@ export const projects: Project[] = [
       { label: 'Users', value: '1K+' },
       { label: 'Modules', value: '10+' },
     ],
-    github: `${GITHUB_USER}/school-management-system`,
-    demo: 'https://school-management-system-jana25knd-lemmanuel659-2201s-projects.vercel.app',
+    demo: 'https://school-management-system-two-nu.vercel.app',
     screenshots: [
       {
         src: '/projects/school/1.png',
@@ -513,7 +599,7 @@ export const techStackGroups = [
 
 export const journeyMilestones = [
   {
-    year: '2025 – 2026',
+    year: '2025 – Present',
     title: 'AI & Workflow Automation Consulting',
     description:
       'Partnering with teams to eliminate manual busywork through custom AI outreach assistants, connected workflows, and real-time monitoring systems like Leon BMS.',

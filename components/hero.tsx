@@ -2,8 +2,9 @@
 
 import Link from 'next/link'
 import Image from 'next/image'
-import { ArrowRight, Mail, Activity, Database, Cpu } from 'lucide-react'
+import { ArrowRight, Calendar, Activity, Database, Cpu } from 'lucide-react'
 import { Button } from '@/components/ui/button'
+import { siteConfig } from '@/lib/portfolio-data'
 import { cn } from '@/lib/utils'
 
 export default function Hero() {
@@ -42,10 +43,10 @@ export default function Hero() {
 
             <div className="flex flex-col sm:flex-row flex-wrap gap-3">
               <Button asChild size="lg" className="bg-sky text-[#0b1023] hover:bg-sky/90 font-medium">
-                <Link href="#projects">
-                  View Projects
-                  <ArrowRight className="w-4 h-4 ml-1" />
-                </Link>
+                <a href={siteConfig.bookingUrl} target="_blank" rel="noopener noreferrer">
+                  <Calendar className="w-4 h-4 mr-1.5" />
+                  Book 15-Min AI Audit
+                </a>
               </Button>
               <Button
                 asChild
@@ -53,9 +54,9 @@ export default function Hero() {
                 variant="outline"
                 className="border-[#cbd5e1]/20 text-[#f8fafc] hover:bg-white/5 bg-transparent"
               >
-                <Link href="#contact">
-                  <Mail className="w-4 h-4 mr-1.5" />
-                  Start a Conversation
+                <Link href="#projects">
+                  View Projects
+                  <ArrowRight className="w-4 h-4 ml-1" />
                 </Link>
               </Button>
             </div>
