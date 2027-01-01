@@ -116,6 +116,8 @@ export interface Project {
   github?: string
   githubSecondary?: string
   demo?: string
+  videoUrl?: string
+  videoPoster?: string
   screenshots?: ProjectScreenshot[]
   featured: boolean
   variant: 'ai' | 'enterprise' | 'fullstack' | 'analytics' | 'desktop'
@@ -144,6 +146,8 @@ export const projects: Project[] = [
       { label: 'Rule Match', value: '95%' },
     ],
     demo: 'https://triageflow-ai-agent.vercel.app',
+    videoUrl: 'https://triageflow-ai-agent.vercel.app/triageflow-demo.mp4',
+    videoPoster: 'https://triageflow-ai-agent.vercel.app/triageflow-poster.png',
     screenshots: [
       {
         src: '/projects/triageflow/inbox.png',

@@ -1,6 +1,7 @@
 'use client'
 
-import { ExternalLink, Github, ArrowUpRight } from 'lucide-react'
+import { useState } from 'react'
+import { ExternalLink, Github, ArrowUpRight, PlayCircle, X } from 'lucide-react'
 import { SectionHeader } from './section-header'
 import { ScrollReveal } from './scroll-reveal'
 import { ProjectVisual } from './project-visual'
@@ -9,6 +10,11 @@ import { Button } from '@/components/ui/button'
 import { cn } from '@/lib/utils'
 
 export default function Projects() {
+  const [activeVideo, setActiveVideo] = useState<{
+    title: string
+    videoUrl: string
+    videoPoster?: string
+  } | null>(null)
   const featured = projects.filter((p) => p.featured)
   const secondary = projects.filter((p) => !p.featured)
 
@@ -103,6 +109,23 @@ export default function Projects() {
                           <ExternalLink className="w-4 h-4 mr-1.5" />
                           Live Demo
                         </a>
+                      </Button>
+                    )}
+                    {project.videoUrl && (
+                      <Button
+                        type="button"
+                        variant="outline"
+                        className="border-sky/40 text-sky hover:bg-sky/10"
+                        onClick={() =>
+                          setActiveVideo({
+                            title: project.title,
+                            videoUrl: project.videoUrl!,
+                            videoPoster: project.videoPoster,
+                          })
+                        }
+                      >
+                        <PlayCircle className="w-4 h-4 mr-1.5" />
+                        Watch 105s Video
                       </Button>
                     )}
                     {project.github && (
@@ -246,6 +269,44 @@ export default function Projects() {
         )}
 
       </div>
+
+      {activeVideo && (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 backdrop-blur-sm p-4"
+          onClick={() => setActiveVideo(null)}
+        >
+          <div
+            className="w-full max-w-4xl rounded-2xl border border-white/15 bg-[#0b1023] shadow-2xl overflow-hidden"
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div className="flex items-center justify-between px-5 py-3.5 border-b border-white/10">
+              <div className="flex items-center gap-2 text-[#f8fafc]">
+                <PlayCircle className="w-4 h-4 text-sky" />
+                <span className="text-sm font-semibold">{activeVideo.title} — 105-Second Walkthrough</span>
+              </div>
+              <button
+                type="button"
+                onClick={() => setActiveVideo(null)}
+                className="p-1.5 rounded-lg text-slate-400 hover:text-white hover:bg-white/10 transition-colors"
+                aria-label="Close video modal"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            </div>
+            <div className="bg-black">
+              <video
+                controls
+                autoPlay
+                playsInline
+                poster={activeVideo.videoPoster}
+                className="w-full aspect-video"
+              >
+                <source src={activeVideo.videoUrl} type="video/mp4" />
+              </video>
+            </div>
+          </div>
+        </div>
+      )}
     </section>
   )
 }
