@@ -30,108 +30,72 @@ export const navLinks = [
 
 export interface ExpertiseItem {
   icon: LucideIcon
+  badge?: string
   title: string
   description: string
   metrics: { label: string; value: string }[]
   features?: string[]
+  demoUrl?: string
+  demoLabel?: string
 }
 
 export const expertiseItems: ExpertiseItem[] = [
   {
-    icon: Brain,
-    title: 'AI Assistants & Support',
+    icon: Terminal,
+    badge: 'Most Popular',
+    title: 'AI Lead Generation & Sales Automation',
     description:
-      'I set up practical AI assistants that help your team answer customer questions faster, search company documents in seconds, and handle routine daily work.',
+      'Captures incoming enquiries, qualifies serious prospects, logs clean records into your CRM or spreadsheet, and sends timely follow-ups so paying leads never slip through the cracks.',
     metrics: [
-      { label: 'AI Systems Built', value: '12+' },
-      { label: 'Tools Connected', value: '8+' },
+      { label: 'Leads Processed', value: '1,400+' },
+      { label: 'Verified Contacts', value: '400+' },
     ],
     features: [
-      'AI Assistants',
-      'Document Search',
-      'Customer Support Help',
-      'Team Productivity',
+      'Enquiry Capture & Qualification',
+      'CRM & Spreadsheet Sync',
+      'Automated Follow-Up Sequences',
+      'Priority Prospect Scoring',
     ],
+    demoUrl: '#projects',
+    demoLabel: 'See Outreach IQ & TriageFlow',
+  },
+  {
+    icon: Brain,
+    badge: 'Core Offer',
+    title: 'AI Customer Support & Operations System',
+    description:
+      'Handles common customer enquiries 24/7, retrieves accurate answers from your company documents, captures customer details, and routes complex issues cleanly to your staff.',
+    metrics: [
+      { label: 'Draft Speed', value: '1s' },
+      { label: 'Rule Match', value: '95%' },
+    ],
+    features: [
+      'Instant Enquiry Answers',
+      'Company Document Retrieval',
+      'Customer Detail Capture',
+      'Smart Staff Handover',
+    ],
+    demoUrl: 'https://triageflow-ai-agent.vercel.app',
+    demoLabel: 'Try TriageFlow Live Demo',
   },
   {
     icon: Layers,
-    title: 'Connected Systems & Tools',
+    badge: 'Back-Office ROI',
+    title: 'Intelligent Document Processing',
     description:
-      'I connect the tools you already rely on—email, spreadsheets, databases, and client portals—so updates flow automatically instead of being copied by hand.',
+      'Extracts data from PDF invoices, receipts, and client forms—organizing records, validating totals, flagging duplicate or suspicious entries for review, and exporting structured reports.',
     metrics: [
-      { label: 'Systems Built', value: '15+' },
-      { label: 'Integrations', value: '20+' },
+      { label: 'Auto Checks', value: '5+' },
+      { label: 'Speed', value: '1s' },
     ],
     features: [
-      'Tool Integration',
-      'Client Portals',
-      'Automated Sync',
-      'Organized Records',
+      'Invoice & Form Extraction',
+      'Validation & Duplicate Checks',
+      'Flagged Exception Review',
+      'Structured Excel & CSV Reports',
     ],
-  },
-  {
-    icon: Terminal,
-    title: 'Workflow Automation',
-    description:
-      'I replace repetitive tasks—like outreach follow-ups, file sorting, data cleanup, and monitoring checks—with reliable automations that save hours every week.',
-    metrics: [
-      { label: 'Workflows Built', value: '30+' },
-      { label: 'Automations', value: '100+' },
-    ],
-    features: [
-      'Task Automation',
-      'Data Processing',
-      'Scheduled Alerts',
-      'Time Savings',
-    ],
-  },
-  {
-    icon: BarChart3,
-    title: 'Dashboards & Reporting',
-    description:
-      'I turn messy spreadsheets and scattered business numbers into clear, easy-to-read dashboards and automatic reports so you can see what matters quickly.',
-    metrics: [
-      { label: 'Dashboards', value: '25+' },
-      { label: 'Reports', value: '40+' },
-    ],
-    features: [
-      'Live Dashboards',
-      'Automated Reports',
-      'Performance Tracking',
-      'Clear Insights',
-    ],
-  },
-  {
-    icon: Building2,
-    title: 'Custom Business Software',
-    description:
-      'I build straightforward business software—from monitoring dashboards and booking platforms to internal team tools—tailored to how your team actually works.',
-    metrics: [
-      { label: 'Platforms', value: '6+' },
-      { label: 'Users Served', value: '500+' },
-    ],
-    features: [
-      'Custom Tools',
-      'Team Dashboards',
-      'Booking & Ops',
-      'Simple Interfaces',
-    ],
-  },
-  {
-    icon: PenLine,
-    title: 'Systems Guides & Training',
-    description:
-      'I provide clear user guides, onboarding playbooks, and simple documentation so anyone on your team can understand and run what we build.',
-    metrics: [
-      { label: 'Guides Written', value: '35+' },
-      { label: 'Playbooks', value: '20+' },
-    ],
-    features: [
-      'Step-by-Step Guides',
-      'Team Playbooks',
-      'Clear Documentation',
-      'Smooth Handover',
-    ],
+    demoUrl: 'https://ledgerflow-invoice-agent.vercel.app',
+    demoLabel: 'Try LedgerFlow Live Demo',
   },
 ]
 
